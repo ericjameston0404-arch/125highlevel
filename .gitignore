@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build & platform outputs
+.vercel/
+.output/
+.nitro/
+.tanstack/
+dist/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Local dev/preview runtime artifacts (keep .grok/app-env.json tracked)
+.grok/preview.pid
+.grok/preview.log
+data/
+classroom-memory.json
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
